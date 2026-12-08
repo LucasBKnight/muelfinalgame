@@ -1,0 +1,48 @@
+[gd_scene load_steps=7 format=3 uid="uid://c6neknyv44uhp"]
+
+[ext_resource type="Texture2D" uid="uid://btlc7fcumpd2o" path="res://Rocket.png" id="1_al867"]
+[ext_resource type="Texture2D" uid="uid://dop3g3n3twf1h" path="res://Exaust.png" id="2_g04ui"]
+[ext_resource type="AudioStream" uid="uid://c2wcfs3250ge" path="res://RocketSoundSFX.mp3" id="3_rful3"]
+
+[sub_resource type="Curve" id="Curve_g04ui"]
+_limits = [-200.0, 200.0, 0.0, 1.0]
+_data = [Vector2(0.0128205, 20.2247), 0.0, 0.0, 0, 0, Vector2(0.974359, 132.584), 38.9513, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_rful3"]
+curve = SubResource("Curve_g04ui")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_g04ui"]
+particle_flag_disable_z = true
+angle_min = -200.0
+angle_max = 200.0
+direction = Vector3(0, 0, 0)
+spread = 30.0
+initial_velocity_max = 100.0
+gravity = Vector3(0, 0, 0)
+linear_accel_min = -10.0
+linear_accel_max = 10.0
+linear_accel_curve = SubResource("CurveTexture_rful3")
+
+[node name="Rocket" type="Node2D"]
+
+[node name="Rocketsprite" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("1_al867")
+
+[node name="RocketExuast" type="GPUParticles2D" parent="."]
+z_index = -1
+position = Vector2(0, 13)
+rotation = 1.5708
+emitting = false
+amount_ratio = 0.819
+texture = ExtResource("2_g04ui")
+lifetime = 0.15
+speed_scale = 5.82
+explosiveness = 0.06
+randomness = 0.26
+trail_lifetime = 0.5
+process_material = SubResource("ParticleProcessMaterial_g04ui")
+
+[node name="RocketSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_rful3")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dlcw2hwc5h1p5"
+path="res://.godot/imported/The Beatles - Here Comes The Sun (1969).mp3-7af268cdf8a03b6acc0b92dea320a3fd.mp3str"
+
+[deps]
+
+source_file="res://songs/The Beatles - Here Comes The Sun (1969).mp3"
+dest_files=["res://.godot/imported/The Beatles - Here Comes The Sun (1969).mp3-7af268cdf8a03b6acc0b92dea320a3fd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

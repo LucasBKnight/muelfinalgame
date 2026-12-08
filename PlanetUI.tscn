@@ -1,0 +1,78 @@
+[gd_scene load_steps=2 format=3 uid="uid://c2mbmtla88q4m"]
+
+[ext_resource type="Script" uid="uid://caeodidfgkwtp" path="res://planet_ui.gd" id="1_ihc63"]
+
+[node name="PlanetUi" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ihc63")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 500
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 100
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/PanelContainer"]
+layout_mode = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 10
+
+[node name="PlanetNameLabel" type="RichTextLabel" parent="MarginContainer/PanelContainer/VBoxContainer/MarginContainer2"]
+layout_mode = 2
+bbcode_enabled = true
+text = "[b]Planet Name[/b]"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="MarginContainer3" type="MarginContainer" parent="MarginContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 1
+
+[node name="SongLabel" type="RichTextLabel" parent="MarginContainer/PanelContainer/VBoxContainer/MarginContainer3"]
+layout_mode = 2
+bbcode_enabled = true
+text = "[b]Planet Name[/b]"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="MarginContainer4" type="MarginContainer" parent="MarginContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 15
+
+[node name="Paragraph" type="RichTextLabel" parent="MarginContainer/PanelContainer/VBoxContainer/MarginContainer4"]
+layout_mode = 2
+bbcode_enabled = true
+text = "[b]Planet Name[/b]"
+fit_content = true
+scroll_active = false
+
+[node name="Song" type="AudioStreamPlayer" parent="."]

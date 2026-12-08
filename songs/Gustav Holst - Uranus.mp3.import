@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://kqe76ab2rvp0"
+path="res://.godot/imported/Gustav Holst - Uranus.mp3-82eef7e2e9c1d9f1a81b496217dec688.mp3str"
+
+[deps]
+
+source_file="res://songs/Gustav Holst - Uranus.mp3"
+dest_files=["res://.godot/imported/Gustav Holst - Uranus.mp3-82eef7e2e9c1d9f1a81b496217dec688.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

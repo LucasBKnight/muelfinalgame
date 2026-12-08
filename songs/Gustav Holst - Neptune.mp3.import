@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://h17tc6kf0mhy"
+path="res://.godot/imported/Gustav Holst - Neptune.mp3-c8efc9d4892c0c9f70d3369a0f38158c.mp3str"
+
+[deps]
+
+source_file="res://songs/Gustav Holst - Neptune.mp3"
+dest_files=["res://.godot/imported/Gustav Holst - Neptune.mp3-c8efc9d4892c0c9f70d3369a0f38158c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

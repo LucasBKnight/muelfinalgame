@@ -1,0 +1,215 @@
+[gd_scene format=3 uid="uid://q6kaa1vvu1lf"]
+
+[ext_resource type="PackedScene" uid="uid://dqxkhfplros26" path="res://UI.tscn" id="1_0f027"]
+[ext_resource type="Texture2D" uid="uid://bk58a6agln4p2" path="res://Solarsystem.png" id="1_nfk4m"]
+[ext_resource type="PackedScene" uid="uid://cwtj3eptls1u2" path="res://Open Screen.tscn" id="2_gyfs4"]
+[ext_resource type="PackedScene" uid="uid://c2mbmtla88q4m" path="res://PlanetUI.tscn" id="3_nfk4m"]
+[ext_resource type="PackedScene" uid="uid://c6neknyv44uhp" path="res://Rocket.tscn" id="4_d5x1h"]
+[ext_resource type="AudioStream" uid="uid://dlcw2hwc5h1p5" path="res://songs/The Beatles - Here Comes The Sun (1969).mp3" id="4_nfk4m"]
+[ext_resource type="Script" uid="uid://btw58md6j3jia" path="res://character_body_2d.gd" id="5_8mm7a"]
+[ext_resource type="AudioStream" uid="uid://dlrncy5hlvoje" path="res://songs/Mercury,_the_Winged_Messenger_-_Concert_Band_-_United_States_Air_Force_Band.mp3" id="5_66tet"]
+[ext_resource type="AudioStream" uid="uid://bfqb5x5igk3sm" path="res://songs/Shocking Blue - Venus (The Original Version).mp3" id="6_qwutr"]
+[ext_resource type="AudioStream" uid="uid://d2qcqy8r7w8mk" path="res://songs/Louis Armstrong - What A Wonderful World (Official Video).mp3" id="7_671wp"]
+[ext_resource type="AudioStream" uid="uid://d2iyji3mw1rql" path="res://songs/David Bowie - Life On Mars.mp3" id="8_42l1d"]
+[ext_resource type="AudioStream" uid="uid://kqe76ab2rvp0" path="res://songs/Gustav Holst - Uranus.mp3" id="8_mo76n"]
+[ext_resource type="AudioStream" uid="uid://b06b3wnktvj6l" path="res://songs/10Track102_vbr.mp3" id="9_42l1d"]
+[ext_resource type="AudioStream" uid="uid://h17tc6kf0mhy" path="res://songs/Gustav Holst - Neptune.mp3" id="9_671wp"]
+[ext_resource type="AudioStream" uid="uid://d1q2alc57dvqo" path="res://songs/Saturn.mp3" id="10_2jcla"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hq1ik"]
+radius = 6.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nfk4m"]
+radius = 127.016
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_66tet"]
+radius = 49.0918
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7ycvg"]
+radius = 72.111
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wr18j"]
+radius = 79.0253
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qwutr"]
+radius = 41.0488
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_671wp"]
+radius = 114.004
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mo76n"]
+radius = 97.0052
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_42l1d"]
+radius = 105.019
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2jcla"]
+radius = 118.609
+
+[node name="Main Scene" type="Node2D" unique_id=1946313668]
+
+[node name="Solarsystem" type="Sprite2D" parent="." unique_id=1790894151]
+z_index = -3
+texture_filter = 1
+position = Vector2(1324, 41)
+texture = ExtResource("1_nfk4m")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=89683639]
+
+[node name="Ui" parent="CanvasLayer" unique_id=2099777135 instance=ExtResource("1_0f027")]
+
+[node name="Sun" parent="CanvasLayer" unique_id=1975209488 instance=ExtResource("3_nfk4m")]
+planet_name = "Sun"
+song_name = "Here Comes The Sun"
+band_name = "The Beatles"
+paragraph_text = "The Sun is unique to our Milky Way galaxy as it provides so much for us as human inhabitants on Earth. Unlike the rest of the planets, the Sun is positioned in the center of the Milky Way, providing light and energy that is necessary for life on Earth. The Sun is often associated with growth, warmth and optimism. The Sun feels very familiar, almost like an old friend that you have not seen in a while that is always supporting you from afar. We experience the Sun daily, and miss it when we do not see it for a while. Although there is no known life on/in the Sun, it creates and allows life to flourish in our solar system. The song “Here Comes The Sun” by The Beatles really helps identify this “personality” with the Sun. With cheerfully optimistic lyrics and a positive tone throughout the song, “Here Comes The Sun” reminds us that there are better times ahead. After a long, dark, cold and gloomy Winter the Sun is always there to greet us in the Summer. The upbeat melody helps create a comforting feeling and atmosphere for the listener that matches the Sun’s personality. "
+song_date = 1969
+detection_area = NodePath("../../planets/Sun")
+song = ExtResource("4_nfk4m")
+
+[node name="Mercury" parent="CanvasLayer" unique_id=416529158 instance=ExtResource("3_nfk4m")]
+planet_name = "Mercury"
+song_name = "Mercury, the Winged Messenger"
+band_name = "Gustav Holst"
+paragraph_text = "Mercury has an energetic, restless, and unpredictable personality. It is the closest planet to the sun and thus is moving the fastest out of all the planets with it completing an orbit in 88 earth days. Its surface temperature fluctuates wildly from 430 degrees celcius to -180 degrees Celsius. This fast moving and big temperature shifts lead people to see it as an unpredictable and intense planet. In history, specifically in Roman mythology, Mercury was the messenger of the gods being tied with speed and messages. The planet's physical properties are largely representative of its mythological identity of movement, adaptability and youthful energy. Gustav Holst’s “Mercury, the Winged Messenger” which was part of his orchestral suite The Planets, represents these physical qualities and personality traits by incorporating a fast tempo, shifting rhythms, and light, almost whimsical instruments. Holst uses contrasting rhythmic patterns to create a feeling of unpredictability and non-stop movement. The lighter instruments create a playful and energetic feel that represents the personality of the Roman messenger god. The song can also be interpreted as reflecting Mercury’s rapid orbit around the sun. The song never feels stationary showing the physical and cultural presentation of the planet. "
+song_date = 1914
+detection_area = NodePath("../../planets/Mercury")
+song = ExtResource("5_66tet")
+
+[node name="Venus" parent="CanvasLayer" unique_id=1460917116 instance=ExtResource("3_nfk4m")]
+planet_name = "Venus"
+song_name = "Venus"
+band_name = "Shocking Blue"
+paragraph_text = "Venus’s personality can be described as beautiful and intense. Throughout history it has been tied with love and beauty because it’s very bright in the sky, and it is the Roman goddess of love. Even though it has a beautiful appearance from Earth, it has one of the most hostile environments in the solar system. It has a very thick atmosphere that has created a runaway greenhouse effect, leading to a surface temperature of around 467 degrees celcius. This contrast between external beauty and internal hostility leads it to have a personality with not only incredible allure but also danger. Venus can also represent passion, intensity, and the concept of looks not showing true personality.  The 1969 song “Venus” by Shocking Blue represents this personality through its lyrics as well as its musical style. The lyrics describe a mythical goddess connecting her to beauty, love, fire, and desire which directly ties to the Roman god “Venus”. The references to fire can also be interpreted as a way to reference Venus’s extreme surface temperature. Musically the song connects to the personality of Venus through its electric guitar riff, steady rhythm and strong vocals. These aspects create a song that's not afraid to take up space and that is very captivating. Instead of representing Venus as soft and peaceful music it is something beautiful and intense which connects more accurately to not just Venus but also love. "
+song_date = 1969
+detection_area = NodePath("../../planets/Venus")
+song = ExtResource("6_qwutr")
+
+[node name="Earth" parent="CanvasLayer" unique_id=1469989199 instance=ExtResource("3_nfk4m")]
+planet_name = "Earth"
+song_name = "What a Wonderful World"
+band_name = "Louis Armstrong"
+paragraph_text = "Earth’s personality can be described as nurturing, diverse, and resilient. Earth is the only planet in the solar system verified to support and hold life. It has an abundance of liquid water, an atmosphere that isn’t too thick or thick and a relatively mild surface temperature. All of these factors allow Earth to support a wide diversity of organisms. Earth's identity is also shaped by the cultures, relationships, and civilizations that humanity has developed throughout its lifespan. In 1977, NASA sent out a golden record to try to communicate with and teach extraterrestrial life about Earth. It included music from cultures around the world, spoken greetings, and natural sounds from Earth. All these put together give Earth a personality based around life, creativity, and growth, giving it the fitting name : “Mother Earth”.Louis Armstrong’s 1967 recording of “What a Wonderful World” represents Earth through its appreciation of nature and human connection. The lyrics talk about natural Earth features like trees, flowers, and blue skies while also including friendship and the growth of future generations. The song has a gentle instrumental section with distinctive Armstrong vocals which create a hopeful and comforting feeling. “What a Wonderful World” leads people down a path to understand and appreciate the world they already live in. Often space songs will portray space as a mystical and mysterious place to explore and leave their problems often including ideas of escapism. The song shows Earth as a place of great beauty that gives us life, as well as a place to live that life through relationships, culture, and meaningful personal experiences. "
+song_date = 1967
+detection_area = NodePath("../../planets/Earth")
+song = ExtResource("7_671wp")
+
+[node name="Mars" parent="CanvasLayer" unique_id=554436851 instance=ExtResource("3_nfk4m")]
+planet_name = "Mars"
+song_name = "Life on Mars"
+band_name = "David Bowie"
+paragraph_text = "Mars, the red god. Early in Mars's history its red color led people to ascribe the planet to Mars, god of war, an avatar of the world's most violent tendencies. It gets its blood red color from the planet's iron rich red dust and in recent years has become a prime target for humanity's first extraterrestrial colonization. A side effect of this obsession with the red planet is that it is one of the most well photographed and well explored planets besides earth and even has its own “google maps” equivalent.David Bowie’s “Life on Mars” is a sad tale about loneliness. It was written as a response to both Frank Sinatra’s “My Way” and as a reaction to the negative response to Bowie’s english adaptation of Clause Francois’s “Comme d’habitude.” It follows a young girl who is trying to escape from life by seeking out media and relates this search to space and the planet mars in particular as a staple of the eras colonial ambitions. The song rings heavy with the almost cosmic horror like ideas of the vastness and surrealness of space."
+song_date = 1971
+detection_area = NodePath("../../planets/Mars")
+song = ExtResource("8_42l1d")
+
+[node name="Jupiter" parent="CanvasLayer" unique_id=1755264610 instance=ExtResource("3_nfk4m")]
+planet_name = "Jupiter"
+song_name = "Drops of Jupiter"
+band_name = "Train"
+paragraph_text = "Jupiter is the largest planet in the solar system and was once considered the avatar of Zeus, the king of gods. Jupiter is a gas giant most famous for its many moons and the planet sized, millenia old storm that still roams its surface. It is linked with ideas of wisdom despite the juvenile rhymes that say otherwise. Its “Spot” reaches up to speeds of 500 miles per hour and is twice the size of earth.Train’s “Drop’s of Jupiter” is a song about grief. Written after he lost his mother he uses Jupiter as a beacon and metaphor for the afterlife. The famous line about drops of Jupiter in her hair is a metaphor used to describe his mothers not cosmic and incorporeal nature as well alluding to the idea that she is on her next great adventure. The song also touches on self discovery with lines like “looking for herself out there.” This is a sort of byplay with the common themes of cosmic exploration and looking for the deceased in the “heavens.”"
+song_date = 2001
+detection_area = NodePath("../../planets/Jupiter")
+song = ExtResource("9_42l1d")
+
+[node name="Saturn" parent="CanvasLayer" unique_id=1071806101 instance=ExtResource("3_nfk4m")]
+planet_name = "Saturn"
+song_name = "Saturn"
+band_name = "Stevie Wonder"
+paragraph_text = "Saturn is most known for its rings of rock and ice. It is named after the rom god of agriculture and time. Saturn is typically associated with mortality and discipline. Saturn is a gas giant and despite it’s size would not be dense enough to sink if placed in water. Additionally, Saturn’s moon titan is well known for it’s liquid methane lakes and rivers. Stevie Wonder's “Saturn” is a notably Afrofuturist song and carries the themes common for the genre. “Saturn” touches on disillusionment on earth and pushes a desire to escape from it. Wonder imagines a utopia away from the sinful nature of earth and specifically calls out the hypocrisy of religion preaching peace while committing acts of violence in said religion’s name. Saturn is characterized as a harmonious place away from war and death which connects to the roman mythology. “Saturn” is ultimately a song about being homesick for a place that does not yet exist."
+song_date = 1976
+detection_area = NodePath("../../planets/Saturn")
+song = ExtResource("10_2jcla")
+
+[node name="Uranus" parent="CanvasLayer" unique_id=1849607861 instance=ExtResource("3_nfk4m")]
+planet_name = "Uranus"
+song_name = "Uranus, The Magician"
+band_name = "Gustav Holst"
+paragraph_text = "[b](Programmer Note: Music kicks in late)[/b] Uranus, the cyan colored ice giant, is often associated with unpredictability and originality. Being the seventh planet from the sun, Uranus has been referred to as Heaven. This stems from the Greek word Ouranos, which means “sky” or “heaven”. According to astrology and mythology, Uranus represents breaking away from tradition and rebellion. With a bluish- green color, the planet is extremely unique in how it rotates almost fully on its side. This helps give the unexplored world its mysterious and eccentric character, almost an outsider in it’s own solar system.Holst’s “Uranus, The Magician” identifies with many of Uranus’s personality traits through its chaotic and unusual musical style. The song has dramatic changes in its energy and rhythm that creates a sense of unpredictability, similar to a “magic trick”, as you are unaware of what's next. Some aspects of the song seem almost playful in a way, while other parts of the song feel like a dramatic build up to something greater. The music does not follow a specific, coordinated pattern, just like Uranus itself."
+song_date = 1915
+detection_area = NodePath("../../planets/Uranus")
+song = ExtResource("8_mo76n")
+
+[node name="Neptune" parent="CanvasLayer" unique_id=475647327 instance=ExtResource("3_nfk4m")]
+planet_name = "Neptune"
+song_name = "Neptune, The Mystic"
+band_name = "Gustav Holst"
+paragraph_text = "[b](Programmer Note: Music kicks in late)[/b] Neptune is a planet that is associated with concepts like imagination and dreams. Being so far away from the sun, 2.8 billion miles to be exact, Neptune has an isolated and distant personality. The large ice giant, known for its deep royal blue color and massive storms, has a mysterious ambiance that makes it easy to associate with the unknown. I would describe Neptune as a place that is quiet and cryptic, almost like waking up from a vivid dream that you can feel slipping away as you try to remember. In another song from Gustav Holst, the song “Neptune, the Mystic” draws on these characteristics through its atmospheric and almost haunting sound. The music builds up slowly, creating a feeling of weightlessly floating through an unknown realm. This song actually reminded me quite a bit of the scene from 2001: A Space Odyssey, in the wormhole scene. I think this song truly connects well with Neptune, not only because of the name, but the fact that the song captures the feeling of mysterious isolation that makes Neptune unique."
+song_date = 1915
+detection_area = NodePath("../../planets/Neptune")
+song = ExtResource("9_671wp")
+
+[node name="OpenScreen" parent="CanvasLayer" unique_id=1929728144 instance=ExtResource("2_gyfs4")]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1443595538]
+motion_mode = 1
+slide_on_ceiling = false
+script = ExtResource("5_8mm7a")
+
+[node name="Rocket" parent="CharacterBody2D" unique_id=1548642744 instance=ExtResource("4_d5x1h")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=721218150]
+position = Vector2(0, 1)
+shape = SubResource("CapsuleShape2D_hq1ik")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1260847380]
+offset = Vector2(100, 0)
+zoom = Vector2(2.5, 2.5)
+
+[node name="planets" type="Node" parent="." unique_id=879955577]
+
+[node name="Sun" type="Area2D" parent="planets" unique_id=1099170561]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="planets/Sun" unique_id=902350993]
+position = Vector2(342, 40)
+shape = SubResource("CircleShape2D_nfk4m")
+
+[node name="Mercury" type="Area2D" parent="planets" unique_id=1771701931]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="planets/Mercury" unique_id=546653489]
+position = Vector2(599, 30)
+shape = SubResource("CircleShape2D_66tet")
+
+[node name="Venus" type="Area2D" parent="planets" unique_id=362041123]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="planets/Venus" unique_id=2001796494]
+position = Vector2(761, 30)
+shape = SubResource("CircleShape2D_7ycvg")
+
+[node name="Earth" type="Area2D" parent="planets" unique_id=646989216]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="planets/Earth" unique_id=80595567]
+position = Vector2(999, 50)
+shape = SubResource("CircleShape2D_wr18j")
+
+[node name="Mars" type="Area2D" parent="planets" unique_id=678322530]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="planets/Mars" unique_id=278209933]
+position = Vector2(1206, 16)
+shape = SubResource("CircleShape2D_qwutr")
+
+[node name="Jupiter" type="Area2D" parent="planets" unique_id=1640729261]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="planets/Jupiter" unique_id=1380107304]
+position = Vector2(1486, 19)
+shape = SubResource("CircleShape2D_671wp")
+
+[node name="Saturn" type="Area2D" parent="planets" unique_id=1724740949]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="planets/Saturn" unique_id=879490889]
+position = Vector2(1749, 34)
+shape = SubResource("CircleShape2D_mo76n")
+
+[node name="Uranus" type="Area2D" parent="planets" unique_id=550078292]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="planets/Uranus" unique_id=109481412]
+position = Vector2(2014, 60)
+shape = SubResource("CircleShape2D_42l1d")
+
+[node name="Neptune" type="Area2D" parent="planets" unique_id=881342178]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="planets/Neptune" unique_id=1069713113]
+position = Vector2(2332, 61)
+shape = SubResource("CircleShape2D_2jcla")
+
+[editable path="CharacterBody2D/Rocket"]
